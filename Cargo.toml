@@ -1,0 +1,17 @@
+[package]
+name = "quasar-poc"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "quasar_poc"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+quasar-lang = { path = "../quasar/lang" }
+quasar-derive = { path = "../quasar/derive" }
+
+[dev-dependencies]
+mollusk-svm = "0.10.3"
+solana-instruction = { version = "3.3.0", features = ["bincode"] }
+solana-address = "2.2"
